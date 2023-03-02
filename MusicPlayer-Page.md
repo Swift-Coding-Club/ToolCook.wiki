@@ -8,3 +8,9 @@
 
 
 ## 음악 소스
+
+[드롭박스에서 다운로드하기](https://www.dropbox.com/s/x4ssoitspa3ohrt/MusicPlaylist_samples.zip?dl=0)
+
+* NCS(No Copyright Sounds) 음원 12곡
+* metadata에는 artwork, title, artist,albumName 이 포함되어있습니다.
+* metadata가 어렵다면, 동봉 된 artworks 폴더에서 이미지를 사용하면됩니다.
