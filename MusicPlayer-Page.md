@@ -16,4 +16,4 @@
 * metadata가 어렵다면, 동봉 된 artworks 폴더에서 이미지를 사용하면됩니다.
 
 ## 참고자료
-만도님 여기에 올려주세요
+[Circular Slider과 음량조절이 가능한 음악 재생 앱 만들기](https://www.youtube.com/watch?v=cj08loZSkzs&t=372s)
