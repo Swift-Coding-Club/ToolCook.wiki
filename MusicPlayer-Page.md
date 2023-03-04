@@ -14,3 +14,6 @@
 * NCS(No Copyright Sounds) 음원 12곡
 * metadata에는 artwork, title, artist,albumName 이 포함되어있습니다.
 * metadata가 어렵다면, 동봉 된 artworks 폴더에서 이미지를 사용하면됩니다.
+
+## 참고자료
+만도님 여기에 올려주세요
