@@ -17,5 +17,7 @@
 
 ## 참고자료
 [Circular Slider과 음량조절이 가능한 음악 재생 앱 만들기](https://www.youtube.com/watch?v=cj08loZSkzs&t=372s)
+
 [파이어베이스 연동해서 음악스트리밍앱 만들기](https://www.youtube.com/watch?v=hkmnQcsz1Bs)
+
 [Apple MusicKit](https://developer.apple.com/musickit/)
